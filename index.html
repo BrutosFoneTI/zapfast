@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Status mutes in ZapFast</title>
+<style>
+:root { color-scheme: light dark; font: 1rem/1.5 system-ui,sans-serif; }
+main { max-width: 68rem; margin: auto; padding: 1.5rem; }
+h1,h2 { line-height: 1.2; }
+.comparison { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap: 1rem; }
+figure { margin: 0; min-width: 0; }
+figcaption { margin-bottom: .4rem; }
+.capture { display: block; overflow: hidden; aspect-ratio: 528 / 706; border: 1px solid GrayText; }
+.capture img { display: block; width: 335.23%; max-width: none; }
+</style>
+<main>
+  <h1>Status mutes in ZapFast</h1>
+  <p>Offline demonstration. Ada Lovelace’s posts move from the main list to the collapsed Muted updates section.</p>
+  <h2>Dark theme</h2>
+  <div class="comparison">
+    <figure><figcaption>Before</figcaption><a class="capture" href="status-before-dark.png"><img src="status-before-dark.png" alt="Ada Lovelace appears in the main Updates list"></a></figure>
+    <figure><figcaption>After</figcaption><a class="capture" href="status-after-dark.png"><img src="status-after-dark.png" alt="The dark Updates list has a collapsed Muted updates section"></a></figure>
+  </div>
+  <h2>Light theme</h2>
+  <div class="comparison">
+    <figure><figcaption>Before</figcaption><a class="capture" href="status-before-light.png"><img src="status-before-light.png" alt="Ada Lovelace appears in the main Updates list"></a></figure>
+    <figure><figcaption>After</figcaption><a class="capture" href="status-after-light.png"><img src="status-after-light.png" alt="The light Updates list has a collapsed Muted updates section"></a></figure>
+  </div>
+</main>
+</html>
